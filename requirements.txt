@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+fastapi-clerk-auth
+pydantic
+httpx
+mcp
+openai-agents
+pytest
+pytest-asyncio

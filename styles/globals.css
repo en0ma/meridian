@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #0d0d0d;
+  --ink-muted: #5a5a5a;
+  --ink-faint: #a0a0a0;
+  --paper: #f5f2eb;
+  --paper-warm: #ede9df;
+  --paper-card: #faf8f4;
+  --accent: #d4531a;
+  --accent-dark: #b04015;
+  --accent-pale: #fceee7;
+  --border: rgba(13,13,13,0.12);
+  --border-strong: rgba(13,13,13,0.25);
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --radius: 4px;
+  --radius-lg: 8px;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-display);
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+/* Markdown output styles */
+.prose-output {
+  font-family: var(--font-display);
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink);
+}
+
+.prose-output h3 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 2rem 0 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.prose-output h3:first-child {
+  margin-top: 0;
+}
+
+.prose-output p {
+  margin: 0.5rem 0;
+}
+
+.prose-output ul, .prose-output ol {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0;
+}
+
+.prose-output li {
+  margin: 0.3rem 0;
+}
+
+.prose-output strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.prose-output code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  background: var(--paper-warm);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.fade-up {
+  animation: fadeUp 0.4s ease both;
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.2s ease infinite;
+}
